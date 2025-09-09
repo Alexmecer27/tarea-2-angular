@@ -1,0 +1,6 @@
+<form [formGroup]='form' (ngSubmit)='submit()'>
+  <input formControlName='username' placeholder='Usuario' required>
+  <input type='password' formControlName='password' placeholder='Contraseña' required>
+  <button type='submit' [disabled]='form.invalid'>Login</button>
+  <p *ngIf='error'>{{ error }}</p>
+</form>
